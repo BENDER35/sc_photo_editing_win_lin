@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+48122121fe20361b79b13fe9590333333cdfb6b60ddbeee188c46167010d99df  sc_photo_editing_win_lin_v1.0.0.zip
+f71ad933de1dd8488369292674ee0413a4a7eed19b31af9cecb6e18407c98328  install_photo_editing.ps1
